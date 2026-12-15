@@ -1,12 +1,31 @@
-# Dependency and resource register
+# Dependency and asset register
 
-The initial register is empty: the application and its dependencies have not yet been added. Planned integrations are not a confirmed part of any build.
+This repository contains application source and dependency manifests. It does not vendor model weights, checkpoints, or third-party runtime installations. Exact resolved JavaScript/Rust versions are recorded in `apps/desktop/package-lock.json` and `apps/desktop/src-tauri/Cargo.lock`; Python version ranges are recorded in `apps/backend/pyproject.toml`.
 
-| Component / resource | Type | Version / commit | Source | License | Delivery method and review status |
-| --- | --- | --- | --- | --- | --- |
+## Direct application dependencies
 
-When selecting dependencies, account for direct and transitive components, platform binaries, and separately downloaded runtimes. For each distributed version of ComfyUI, review the corresponding source code, modifications, and other applicable GPL requirements; obligations depend on the actual distribution method.
+| Area | Direct dependencies | Version source | Notes |
+| --- | --- | --- | --- |
+| Desktop host | `tauri`, `tauri-plugin-opener`, `tauri-plugin-dialog`, `tauri-build` | `apps/desktop/src-tauri/Cargo.toml` and `Cargo.lock` | Rust/Tauri native application and plugins. |
+| Frontend runtime | `@tauri-apps/api`, `@tauri-apps/plugin-dialog`, `@tauri-apps/plugin-opener`, `react`, `react-dom`, `react-markdown`, `rehype-raw`, `rehype-sanitize`, `remark-gfm` | `apps/desktop/package.json` and `package-lock.json` | Tauri bridge, React UI, and sanitized Markdown/model-card rendering. |
+| Frontend tooling | `@tauri-apps/cli`, `@vitejs/plugin-react`, TypeScript, Vite, React type packages | `apps/desktop/package.json` and `package-lock.json` | Development and build tools; not runtime model engines. |
+| Local API | FastAPI, `uvicorn[standard]`, `psutil` | `apps/backend/pyproject.toml` and `requirements.txt` | Python API, local ASGI server, and system information. |
+| External service | Hugging Face public model repository API | API/repository metadata at request time | Used for public model discovery and downloads. No API key is required by the current catalog flow. |
 
-Review code, models, workflows, LoRAs, and custom nodes separately: establish their provenance, version, hash, license, terms of use, and distribution rights. Unknown terms require review before inclusion in a distribution. Do not place model weights, secrets, or user data in the repository.
+The manifests and lockfiles are the authoritative source for dependency versions. Resolve each direct and transitive package's exact license from its published package metadata before preparing a redistributable release; do not infer a release's complete license obligations from this summary.
 
-Before publishing a release, the project plans to review its contents and licenses, generate an SBOM, and update [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). This register does not replace license texts or an inspection of the actual artifact.
+## Runtime assets and integrations
+
+No model weights, checkpoints, LoRAs, workflows, ComfyUI installation, or language-model runtime binaries are included in the source repository. The current engine browser detects selected local runtimes; it does not install or redistribute them. Any future downloader or bundled runtime requires a separate version, provenance, integrity, license, and redistribution review.
+
+## Review procedure
+
+Before adding a dependency or asset:
+
+1. Review direct and transitive packages, platform-specific binaries, source, maintainer, and license terms.
+2. Record the dependency in its manifest and lockfile; record separately downloaded assets in the notice register.
+3. Check redistribution, attribution, source-offer, and notice obligations for the actual delivery format.
+4. Preserve required license/copyright texts and include a verified SBOM with a release.
+5. Audit the contents of the actual release archive/installer, not only the source tree.
+
+See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). This register is not legal advice and is not a substitute for release-specific review.

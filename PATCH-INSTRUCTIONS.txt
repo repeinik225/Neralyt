@@ -1,0 +1,7 @@
+Tensorleaf documentation refresh — GitHub patch
+
+Files are stored at their repository-relative paths. Apply/commit those files to the GitHub repository, preserving directory structure. LICENSE is intentionally not included: it is the unmodified GNU GPL v3 text, whose header explicitly prohibits changing the license document. README now explains the licensing and points to dependency/notice registers. Do not mass-replace compatibility references such as ai-studio-* storage keys or AI-Studio data folder migration paths; these preserve users' settings and model data.
+
+Suggested commit title: `docs: refresh Tensorleaf project and contribution guidance`
+
+The documentation describes early implementation accurately; it does not claim local inference, engine installation, networking, or media workflows are already implemented.

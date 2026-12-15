@@ -1,20 +1,25 @@
 ---
-name: Bug report
-about: Report a problem with the project
+name: Tensorleaf bug report
+about: Report a reproducible problem in Tensorleaf
 labels: bug
 ---
 
-## Bug description
+## Summary
 
 ## Steps to reproduce
 1.
 
-## Expected and actual behavior
+## Expected behavior
+
+## Actual behavior
 
 ## Environment
-- Windows version:
-- Application version or commit:
+- Tensorleaf version or commit:
+- Windows version/build:
+- Node.js version (if running from source):
+- Rust version (if running from source):
+- Python version (if backend-related):
 
-## Additional information
+## Logs or screenshots
 
-Do not post keys, personal data, chats, or other confidential information.
+Remove usernames, personal paths, tokens, private chats, and other sensitive information before posting logs. Do not attach model weights or private data.
