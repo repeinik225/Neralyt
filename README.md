@@ -6,7 +6,7 @@
 
 Tensorleaf is a planned local-first desktop workspace for AI models on Windows. The project direction is to bring local model discovery, model management, and later inference into one desktop application.
 
-> **Status: early planning.** This public repository currently contains project documentation and GitHub templates only. The application source, installers, and downloadable builds are not published here. There is no runnable application in this repository, and the ideas below should not be read as implemented features.
+> **Status: early development.** This public repository currently contains project documentation and GitHub templates only. The application source, installers, and downloadable builds are not published here. There is no runnable application in this repository, and the ideas below should not be read as implemented features.
 
 ## Project direction
 
