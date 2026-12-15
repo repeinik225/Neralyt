@@ -1,23 +1,30 @@
-# AI-Studio
+# Tensorleaf
 
-A local desktop AI studio for Windows with managed language models and image generation through ComfyUI.
+Tensorleaf is a planned local-first desktop workspace for AI models on Windows. The project direction is to bring local model discovery, model management, and later inference into one desktop application.
 
-**Status: early development; the application is not yet ready for use.** There is currently no runnable application in this repository. The capabilities described below have not yet been implemented.
+> **Status: early planning.** This public repository currently contains project documentation and GitHub templates only. The application source, installers, and downloadable builds are not published here. There is no runnable application in this repository, and the ideas below should not be read as implemented features.
 
 ## Project direction
 
-- A Windows 10/11 desktop application with a unified interface for local models and image generation.
-- Application-managed installation and lifecycle of llama.cpp and ComfyUI; ComfyUI is the only planned image generation engine.
-- Chat with local language models, portable chat history, and extensible language runtime adapters.
-- File, tool, and agent workflows with permission controls; isolated code execution is considered a separate phase.
-- Tracking licenses and distribution terms for third-party code, models, workflows, LoRAs, and custom nodes.
+- A Windows desktop application for local AI models.
+- Model discovery and user-controlled downloads, with clear information about formats, licenses, and system requirements.
+- Local language-model runtimes, with a shared adapter interface; `llama.cpp` is one candidate for an early integration.
+- A future media workflow area; ComfyUI is under consideration as an image-generation integration.
+- Portable chat history and, later, file/tool workflows with explicit permission controls.
+- Separate review of third-party software, model weights, workflows, LoRAs, and custom nodes before redistribution.
 
-## Project boundaries
+All items above are project direction, not a promise that a feature is implemented or available to download.
 
-The primary mode is a local desktop application. Optional browser access from devices on the local network may be added later and will be disabled by default. If implemented, users will be able to choose whether authentication is required. Remote access over the internet is out of scope. Internal services must remain bound to loopback; only an explicitly enabled LAN-facing interface may accept local network connections.
+## Development and contributions
 
-Source code and future releases are intended for publication on GitHub. Model weights, user data, and secrets must not be committed to the repository.
+The application code is not included in this public repository yet, so it cannot currently be built or run from a clone of this repository. Build prerequisites and commands will be documented when source code is ready to publish. For now, use GitHub Issues to discuss bugs in the published repository materials or propose changes to the project direction. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## License and dependencies
+## Privacy and project boundaries
 
-The project's own code is licensed under **GNU GPL version 3 or any later version** (SPDX: `GPL-3.0-or-later`); the full version 3 text is in [LICENSE](LICENSE). Third-party components and resources may have their own terms; see [DEPENDENCIES.md](DEPENDENCIES.md) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+The intended product is local-first. Any future local service should bind to loopback by default; LAN access, if ever implemented, must be explicit and disabled by default. Remote access over the public internet is not part of the current project direction.
+
+Do not commit credentials, personal data, private chat histories, model weights, or other user data. Do not upload application binaries or source to this repository until the project is ready for public development.
+
+## License
+
+The project's own code and materials are intended to use the GNU General Public License, version 3 or (at your option) any later version (`GPL-3.0-or-later`). [`LICENSE`](LICENSE) is the unmodified GNU GPL version 3 text and must remain verbatim. Third-party components and assets may have separate licenses; see [DEPENDENCIES.md](DEPENDENCIES.md) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).

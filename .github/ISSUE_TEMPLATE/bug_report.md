@@ -1,20 +1,17 @@
 ---
-name: Bug report
-about: Report a problem with the project
+name: Tensorleaf repository/documentation issue
+about: Report a problem in the public project materials
 labels: bug
 ---
 
-## Bug description
+## Where did you find the problem?
+
+File, page, or repository setting:
+
+## What is incorrect or confusing?
 
 ## Steps to reproduce
-1.
 
-## Expected and actual behavior
+## Expected and actual result
 
-## Environment
-- Windows version:
-- Application version or commit:
-
-## Additional information
-
-Do not post keys, personal data, chats, or other confidential information.
+Do not include secrets, private information, model files, or user data. The application source is not published in this repository yet; issues about unavailable app behavior may not be reproducible from this public project.

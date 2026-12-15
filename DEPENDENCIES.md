@@ -1,12 +1,15 @@
-# Dependency and resource register
+# Dependency and asset register
 
-The initial register is empty: the application and its dependencies have not yet been added. Planned integrations are not a confirmed part of any build.
+The public repository currently contains documentation and GitHub templates, but no application source, dependency manifests, vendored libraries, or runtime assets. There are therefore no application dependencies or third-party assets registered as included in this repository at this time.
 
-| Component / resource | Type | Version / commit | Source | License | Delivery method and review status |
-| --- | --- | --- | --- | --- | --- |
+The project direction mentions potential future integrations such as local language-model runtimes and ComfyUI. Those are plans only; they are not dependencies shipped or installed by this public repository.
 
-When selecting dependencies, account for direct and transitive components, platform binaries, and separately downloaded runtimes. For each distributed version of ComfyUI, review the corresponding source code, modifications, and other applicable GPL requirements; obligations depend on the actual distribution method.
+Before application source or a release is published:
 
-Review code, models, workflows, LoRAs, and custom nodes separately: establish their provenance, version, hash, license, terms of use, and distribution rights. Unknown terms require review before inclusion in a distribution. Do not place model weights, secrets, or user data in the repository.
+1. Add dependency manifests and lockfiles with the source code; treat those files as the authoritative version record.
+2. Review direct and transitive components, platform-specific binaries, maintainers, sources, and license terms.
+3. Record separately downloaded runtimes and assets with exact version/commit, source, hash, license, and redistribution terms.
+4. Preserve required license and copyright notices; audit the contents of each actual release artifact.
+5. Generate and publish a verified Software Bill of Materials (SBOM) for redistributable releases.
 
-Before publishing a release, the project plans to review its contents and licenses, generate an SBOM, and update [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). This register does not replace license texts or an inspection of the actual artifact.
+Model weights, checkpoints, LoRAs, workflows, and custom nodes require separate provenance and rights review. Tensorleaf's own license does not automatically apply to third-party material. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). This register is not legal advice.

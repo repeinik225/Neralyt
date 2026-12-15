@@ -4,8 +4,9 @@
 
 ## Verification
 
-- [ ] I tested the changes or explained why testing does not apply
-- [ ] I did not add secrets, user data, or model weights
-- [ ] I considered licenses and notices for new third-party components, if applicable
+- [ ] Documentation links and Markdown formatting were checked
+- [ ] No application binaries, secrets, personal data, model weights, or downloaded runtimes were added
+- [ ] `LICENSE` remains the unmodified GPL v3 text
+- [ ] Dependency or third-party notices were updated if this change adds any such material
 
 ## Related issues

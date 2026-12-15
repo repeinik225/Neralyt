@@ -1,13 +1,13 @@
 ---
-name: Feature request
-about: Suggest an improvement to the project
+name: Tensorleaf project suggestion
+about: Suggest a change to the project direction or public materials
 labels: enhancement
 ---
 
-## Task or problem
+## Problem or use case
 
-## Proposed solution
+## Proposed idea
 
-## Alternatives and additional context
+## Alternatives and constraints
 
-Do not post keys, personal data, or user chats.
+The application source is not published here yet, so describe the user problem and intended behavior rather than assuming a feature is already available. Do not include credentials, private chats, or personal data.
