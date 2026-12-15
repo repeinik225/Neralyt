@@ -25,8 +25,6 @@ The intended product is local-first. Any future local service should bind to loo
 
 Do not commit credentials, personal data, private chat histories, model weights, or other user data. Do not upload application binaries or source to this repository until the project is ready for public development.
 
-When existing prototype code is prepared for publication, preserve compatibility and migration for the old `ai-studio-*` browser settings, the `AI_STUDIO_PYTHON` developer override, and former `AI-Studio` / `AI Studio` data directories. Do not remove these references without a reviewed migration plan for user settings and downloaded data.
-
 ## License
 
 The project's own code and materials are intended to use the GNU General Public License, version 3 or (at your option) any later version (`GPL-3.0-or-later`). [`LICENSE`](LICENSE) is the unmodified GNU GPL version 3 text and must remain verbatim. Third-party components and assets may have separate licenses; see [DEPENDENCIES.md](DEPENDENCIES.md) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
