@@ -1,25 +1,17 @@
 ---
-name: Tensorleaf bug report
-about: Report a reproducible problem in Tensorleaf
+name: Tensorleaf repository/documentation issue
+about: Report a problem in the public project materials
 labels: bug
 ---
 
-## Summary
+## Where did you find the problem?
+
+File, page, or repository setting:
+
+## What is incorrect or confusing?
 
 ## Steps to reproduce
-1.
 
-## Expected behavior
+## Expected and actual result
 
-## Actual behavior
-
-## Environment
-- Tensorleaf version or commit:
-- Windows version/build:
-- Node.js version (if running from source):
-- Rust version (if running from source):
-- Python version (if backend-related):
-
-## Logs or screenshots
-
-Remove usernames, personal paths, tokens, private chats, and other sensitive information before posting logs. Do not attach model weights or private data.
+Do not include secrets, private information, model files, or user data. The application source is not published in this repository yet; issues about unavailable app behavior may not be reproducible from this public project.

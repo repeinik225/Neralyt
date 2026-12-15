@@ -1,73 +1,32 @@
 # Tensorleaf
 
-Tensorleaf is a local-first desktop workspace for exploring and managing local AI models. It is built with Tauri, React, TypeScript, Rust, and a small Python/FastAPI backend.
+Tensorleaf is a planned local-first desktop workspace for AI models on Windows. The project direction is to bring local model discovery, model management, and later inference into one desktop application.
 
-> **Project status:** Early development. The desktop shell, local system diagnostics, Hugging Face model discovery, and selected-file downloads are implemented. Local inference/chat, engine installation and lifecycle controls, network serving, and media workflows are still under development. Do not treat the current app as a production release.
+> **Status: early planning.** This public repository currently contains project documentation and GitHub templates only. The application source, installers, and downloadable builds are not published here. There is no runnable application in this repository, and the ideas below should not be read as implemented features.
 
-## Run on Windows (development)
+## Project direction
 
-### Prerequisites
+- A Windows desktop application for local AI models.
+- Model discovery and user-controlled downloads, with clear information about formats, licenses, and system requirements.
+- Local language-model runtimes, with a shared adapter interface; `llama.cpp` is one candidate for an early integration.
+- A future media workflow area; ComfyUI is under consideration as an image-generation integration.
+- Portable chat history and, later, file/tool workflows with explicit permission controls.
+- Separate review of third-party software, model weights, workflows, LoRAs, and custom nodes before redistribution.
 
-- Windows 10 or 11
-- Node.js LTS and npm
-- Rust 1.92 or newer, with the MSVC toolchain and Windows build tools
-- WebView2 Runtime
-- Python 3.11 or newer available through the Windows `py` launcher
-- Internet access when installing dependencies or searching/downloading public Hugging Face files
+All items above are project direction, not a promise that a feature is implemented or available to download.
 
-### First-time setup
+## Development and contributions
 
-Open PowerShell in `apps/desktop` and run:
+The application code is not included in this public repository yet, so it cannot currently be built or run from a clone of this repository. Build prerequisites and commands will be documented when source code is ready to publish. For now, use GitHub Issues to discuss bugs in the published repository materials or propose changes to the project direction. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-```powershell
-npm install
-npm run setup:backend
-npm run tauri dev
-```
+## Privacy and project boundaries
 
-`npm run setup:backend` creates `apps/backend/.venv` and installs the backend package and its dependencies. Run it once per project checkout, and again if backend dependencies change. If it fails, check `py --version`, confirm that Python 3.11+ is installed, and review the pip error shown in the terminal. Backend startup logs are written to the same terminal as Tauri.
+The intended product is local-first. Any future local service should bind to loopback by default; LAN access, if ever implemented, must be explicit and disabled by default. Remote access over the public internet is not part of the current project direction.
 
-### Useful development commands
+Do not commit credentials, personal data, private chat histories, model weights, or other user data. Do not upload application binaries or source to this repository until the project is ready for public development.
 
-```powershell
-# From apps/desktop
-npm run build
-npm run tauri dev
-
-# From apps/backend
-.\.venv\Scripts\python.exe -m unittest discover -s tests -v
-```
-
-The application uses a local backend on `127.0.0.1:43821`; Vite proxies `/api` requests to that service while running in development. The backend is started by the Tauri application. Do not start a second backend on the same port unless you have changed the configuration intentionally.
-
-## Current functionality and limitations
-
-- Desktop shell with English and Russian interface, saved preferences, and migration of older saved settings.
-- Local backend health and system information, including GPU inventory where supported by the host system.
-- Public Hugging Face catalog search, repository metadata, model-file details, and downloads of files explicitly selected by the user.
-- Model download directory selection and safe migration of the previous model/engine directories when the new Tensorleaf directory does not already exist.
-- Engine detection is informational. Installation, update, registration of external engines, and start/stop controls are not implemented yet.
-- Chat inference, network serving, and ComfyUI workflows are not implemented yet. The presence of their interface sections does not mean those services are running.
-
-Model search sends the search query to Hugging Face. Chat history and API keys are not sent by the model browser. Repository README/model-card text is untrusted input: it is rendered as sanitized Markdown, and its code is not executed.
-
-## Repository layout
-
-```text
-apps/
-  backend/       Python API, package metadata, and backend tests
-  desktop/       React/Vite UI and Tauri/Rust desktop host
-.github/        GitHub issue and pull-request templates
-```
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution and verification steps, [DEPENDENCIES.md](DEPENDENCIES.md) for direct dependencies, and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for notice/release review requirements.
-
-## Privacy and local data
-
-The backend listens on loopback (`127.0.0.1`) and the network-access section is currently informational; no LAN or remote server is implemented. Model files and user settings are stored outside the source repository. Never commit model weights, personal chats, credentials, local databases, or other user data.
-
-During the Tensorleaf rename, compatibility is intentionally retained for old `ai-studio-*` browser settings, the `AI_STUDIO_PYTHON` developer override, and former `AI-Studio` / `AI Studio` data directories. These old strings exist only to preserve/migrate user settings and downloaded data; do not remove them without a migration plan.
+When existing prototype code is prepared for publication, preserve compatibility and migration for the old `ai-studio-*` browser settings, the `AI_STUDIO_PYTHON` developer override, and former `AI-Studio` / `AI Studio` data directories. Do not remove these references without a reviewed migration plan for user settings and downloaded data.
 
 ## License
 
-Tensorleaf's own code is licensed under the GNU General Public License, version 3 or (at your option) any later version (`GPL-3.0-or-later`). The [`LICENSE`](LICENSE) file is the unmodified license text and must remain verbatim. Third-party code, model weights, workflows, LoRAs, and custom nodes may have separate licenses and terms; see the dependency and notice registers before redistributing them.
+The project's own code and materials are intended to use the GNU General Public License, version 3 or (at your option) any later version (`GPL-3.0-or-later`). [`LICENSE`](LICENSE) is the unmodified GNU GPL version 3 text and must remain verbatim. Third-party components and assets may have separate licenses; see [DEPENDENCIES.md](DEPENDENCIES.md) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
