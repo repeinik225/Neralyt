@@ -52,6 +52,8 @@ node_modules/
 /coverage/
 /dist/
 /build/
+/apps/desktop/coverage/
+/apps/desktop/dist/
 
 # Rust / Tauri build output (keep Cargo.lock for applications)
 target/
@@ -71,6 +73,9 @@ src-tauri/gen/schemas/
 /models/
 /checkpoints/
 /loras/
+
+# Portable application data (SQLite, settings, engine installs, model weights)
+NeralytData/
 
 # Local generated content and user data
 /outputs/
