@@ -1,6 +1,6 @@
-# Contributing to Tensorleaf
+# Contributing to Neralyt
 
-Thanks for your interest in Tensorleaf. The project is in early planning, and its application source is not published in this repository. Please open an issue before proposing a substantial change to project direction.
+Thanks for your interest in Neralyt. The project is in early development, and its application source is not published in this repository. Please open an issue before proposing a substantial change to project direction.
 
 ## What can be contributed now
 

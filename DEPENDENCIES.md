@@ -12,4 +12,4 @@ Before application source or a release is published:
 4. Preserve required license and copyright notices; audit the contents of each actual release artifact.
 5. Generate and publish a verified Software Bill of Materials (SBOM) for redistributable releases.
 
-Model weights, checkpoints, LoRAs, workflows, and custom nodes require separate provenance and rights review. Tensorleaf's own license does not automatically apply to third-party material. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). This register is not legal advice.
+Model weights, checkpoints, LoRAs, workflows, and custom nodes require separate provenance and rights review. Neralyt's own license does not automatically apply to third-party material. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). This register is not legal advice.

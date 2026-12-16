@@ -1,10 +1,10 @@
-# Tensorleaf
+# Neralyt
 
 <p align="center">
-  <img src="assets/brand/tensorleaf-mark.png" alt="Tensorleaf logo" width="128">
+  <img src="assets/brand/neralyt-wordmark.png" alt="Neralyt logo" width="256">
 </p>
 
-Tensorleaf is a planned local-first desktop workspace for AI models on Windows. The project direction is to bring local model discovery, model management, and later inference into one desktop application.
+Neralyt is a planned local-first desktop workspace for open-weight AI models on Windows. The project direction is to bring local model discovery, model management, and later inference into one desktop application.
 
 > **Status: early development.** This public repository currently contains project documentation and GitHub templates only. The application source, installers, and downloadable builds are not published here. There is no runnable application in this repository, and the ideas below should not be read as implemented features.
 
@@ -35,4 +35,4 @@ The project's own source code and documentation are made available under the GNU
 
 Third-party components and assets may have separate licenses; see [DEPENDENCIES.md](DEPENDENCIES.md) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
-The Tensorleaf name, logo, and other brand assets are not licensed under the GNU GPL. See [TRADEMARKS.md](TRADEMARKS.md). Copyright and project notices are collected in [NOTICE](NOTICE).
+The Neralyt name, logo, and other brand assets are not licensed under the GNU GPL. See [TRADEMARKS.md](TRADEMARKS.md). Copyright and project notices are collected in [NOTICE](NOTICE).

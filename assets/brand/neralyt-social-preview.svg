@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Neralyt social preview">
+  <title>Neralyt social preview</title>
+  <desc>Neralyt — Local-first AI model workspace for Windows. Early development.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070412"/>
+      <stop offset="1" stop-color="#1A1040"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#background)"/>
+
+  <!-- Maintainer-provided Neralyt mark, nested from neralyt-mark.svg. -->
+  <svg x="112" y="180" width="280" height="280" viewBox="0 0 512 512" role="img" aria-label="Neralyt mark">
+    <title>Neralyt</title>
+    <defs>
+      <linearGradient id="a-face" gradientUnits="userSpaceOnUse" x1="243.4" y1="149.49" x2="67.22" y2="325.4"><stop offset="0" stop-color="#857BE0"/><stop offset="0.25" stop-color="#8689E4"/><stop offset="0.375" stop-color="#8895E5"/><stop offset="0.625" stop-color="#8EAFEE"/><stop offset="0.75" stop-color="#8EBCF3"/><stop offset="1" stop-color="#8FCCF7"/></linearGradient>
+      <linearGradient id="a-fold" gradientUnits="userSpaceOnUse" x1="259.11" y1="262.53" x2="295.69" y2="181.36"><stop offset="0" stop-color="#7691DA"/><stop offset="0.375" stop-color="#7286D5"/><stop offset="1" stop-color="#6573C4"/></linearGradient>
+      <linearGradient id="b-face" gradientUnits="userSpaceOnUse" x1="450.81" y1="241.13" x2="242.89" y2="298.29"><stop offset="0" stop-color="#7A51D9"/><stop offset="0.25" stop-color="#7853D7"/><stop offset="0.75" stop-color="#7B53DC"/><stop offset="1" stop-color="#8159DD"/></linearGradient>
+      <linearGradient id="b-fold" gradientUnits="userSpaceOnUse" x1="185.18" y1="258.16" x2="294.09" y2="325.66"><stop offset="0" stop-color="#7A71DD"/><stop offset="0.625" stop-color="#735ED4"/><stop offset="1" stop-color="#6750C9"/></linearGradient>
+      <clipPath id="clip-a"><path d="M214.85 182.73C198.25 191.46 185.67 206.13 177.77 223L124.63 336.61C120.99 344.39 118.53 351.64 109.29 353.96C90.77 358.61 69.68 339.49 78.51 320.7L132.44 205.85C138.37 193.22 146.1 181.39 156.92 172.38C180.14 153.05 212.19 146.91 241.24 154.46C250.54 156.88 257.8 159.75 265.08 164.4C267.55 165.97 270.03 167.75 272.58 169.78C285.23 179.84 294.03 192.11 300.97 206.62L315.22 236.4C320.31 247.04 326.1 254.93 319.11 266.59C309.88 282 284.37 284.47 276.29 268.34L253.95 223.75C248.62 213.12 244.01 205.09 235.34 196.73C228.8 190.42 222.83 186.89 214.85 182.73Z"/></clipPath>
+      <clipPath id="clip-b"><path d="M297.92 329.28C300.4 327.72 302.92 326.21 305.27 324.45C318.6 314.52 327.45 300.35 334.42 285.53L392.2 162.75C403.15 139.48 446.71 159.31 431.99 190.67L378.7 304.21C375.08 311.92 370.33 319.24 365.02 325.88C345.19 350.73 317.01 363.91 285.09 359.4C271.93 357.53 259.62 352.66 248.79 345.53C234.06 335.83 222.05 321.95 214.34 305.81L196 267.43C193.49 262.19 189.02 253.95 189.53 248.17C191.12 230.32 217.31 220.87 230.27 235.44C233.86 239.46 241.77 254.06 244.44 259.39L259.58 289.54C269.23 308.76 278.34 319.72 297.92 329.28Z"/></clipPath>
+    </defs>
+    <rect width="512" height="512" rx="104.8" fill="#150D37"/>
+    <g clip-path="url(#clip-a)">
+      <rect x="72.44" y="147.33" width="366.55" height="216.95" fill="url(#a-face)"/>
+      <path d="M265.08 164.4C267.55 165.97 270.03 167.75 272.58 169.78C285.23 179.84 294.03 192.11 300.97 206.62L315.22 236.4C320.31 247.04 326.1 254.93 319.11 266.59C309.88 282 284.37 284.47 276.29 268.34L253.95 223.75C248.62 213.12 244.01 205.09 235.34 196.73C228.8 190.42 222.83 186.89 214.85 182.73C229.17 171.22 247.78 168.67 265.08 164.4Z" fill="url(#a-fold)"/>
+    </g>
+    <g clip-path="url(#clip-b)">
+      <rect x="72.44" y="147.33" width="366.55" height="216.95" fill="url(#b-face)"/>
+      <path d="M248.79 345.53C234.06 335.83 222.05 321.95 214.34 305.81L196 267.43C193.49 262.19 189.02 253.95 189.53 248.17C191.12 230.32 217.31 220.87 230.27 235.44C233.86 239.46 241.77 254.06 244.44 259.39L259.58 289.54C269.23 308.76 278.34 319.72 297.92 329.28C283.31 339.03 265.64 341.91 248.79 345.53Z" fill="url(#b-fold)"/>
+    </g>
+  </svg>
+  <rect x="112" y="180" width="280" height="280" rx="57.3" fill="none" stroke="#8FCCF7" stroke-opacity="0.14" stroke-width="2"/>
+
+  <rect x="432" y="180" width="1" height="280" fill="#8FCCF7" opacity="0.20"/>
+
+  <text x="480" y="282" fill="#F3F0FF" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif" font-size="92" font-weight="700" letter-spacing="-2">Neralyt</text>
+  <text x="480" y="355" fill="#C9C2E8" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif" font-size="32">Local-first AI model workspace for Windows</text>
+
+  <rect x="480" y="416" width="260" height="52" rx="26" fill="#8FCCF7" fill-opacity="0.10" stroke="#8FCCF7" stroke-opacity="0.24"/>
+  <text x="504" y="449" fill="#B9E2FF" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif" font-size="22">Early development</text>
+</svg>
